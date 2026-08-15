@@ -1,0 +1,24 @@
+# --- API ---
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+
+# --- Database ---
+psycopg[binary]
+psycopg-pool
+
+# --- Geospatial (Step 1 onward) ---
+geopandas
+rasterio
+shapely
+pyproj
+rasterstats
+osmnx
+numpy
+pandas
+
+# --- Notebooks + modeling (Step 1.5 onward) ---
+jupyterlab
+scikit-learn
+matplotlib
